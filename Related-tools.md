@@ -10,3 +10,7 @@ This page lists SDF related tools hosted in other repositories
 ## Web tools
 
 [YANG conversion](http://sdf-yang-converter.org)
+
+## IDE integration
+
+* [Visual Studio Code](https://github.com/ietf-wg-asdf/SDF/wiki/IDE-support-for-SDF-files) JSON schema for SDF
