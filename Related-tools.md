@@ -6,6 +6,7 @@ This page lists SDF related tools hosted in other repositories
 * [W3C WoT](https://github.com/JKRhb/sdf-wot-converter): SDF to [WoT TD](https://www.w3.org/TR/wot-thing-description/) (including Thing Models) conversion
 * [YANG](https://github.com/jkiesewalter/sdf-yang-converter): YANG to/from SDF converter; 
 * [DTDL](https://github.com/EricssonResearch/ipso-odm/tree/sdf-dtdl#onedm-sdf-to-dtdl-converter): early implementation of DTDL to/from SDF conversion
+* [Matter](https://github.com/niklasbhv/sdf-matter-converter): Matter <-> SDF conversion tool
 
 ## Web tools
 
