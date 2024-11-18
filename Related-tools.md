@@ -10,8 +10,8 @@ This page lists SDF related tools hosted in other repositories
 
 ## Web tools
 
-[YANG conversion](http://sdf-yang-converter.org)
-[Online SDF editor](https://wishi.nomadiclab.com/onedm-editor/)
+* [YANG conversion](http://sdf-yang-converter.org)
+* [Online SDF editor](https://wishi.nomadiclab.com/onedm-editor/)
 
 ## IDE integration
 
